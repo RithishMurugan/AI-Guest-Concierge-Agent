@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Priya & Arjun — Registry</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="assets/styles.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
+<style>
+@keyframes floatUp{0%{transform:translateY(100%) rotate(0deg);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-20%) rotate(360deg);opacity:0}}@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+</style>
+</head>
+<body>
+<header>
+  <h1 class="names" style="font-family:'Playfair Display',serif;font-size:48px;color:#d4a574;margin:20px 0 15px;font-weight:600;letter-spacing:1px;text-shadow:0 2px 4px rgba(0,0,0,0.1)">Priya & Arjun</h1>
+  <div class="meta" style="color:#7a6b8a;letter-spacing:.2em;text-transform:uppercase;font-size:14px;margin:0 0 25px;font-weight:500">Sunday, September 21, 2025 • Chicago, IL</div>
+  <nav class="main" style="display:flex;gap:25px;justify-content:center;flex-wrap:wrap;margin:0">
+    <a href="index.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Home</a>
+    <a href="story.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Our Story</a>
+    <a href="photos.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Photos</a>
+    <a href="faq.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Q + A</a>
+    <a href="travel.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Travel</a>
+    <a href="registry.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Registry</a>
+    <a href="rsvp.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">RSVP</a>
+  </nav>
+</header>
+<main>
+<section id="registry" class="reveal">
+  <h2 style="text-align:center;margin:0 0 18px">Our Wish List</h2>
+  <p style="text-align:center;color:var(--muted);margin:0 0 30px;font-style:italic">No boxed gifts please — your blessings are enough. 💕</p>
+  
+  <div class="registry-container">
+    <div class="registry-header">
+      <h3 class="registry-title">Our Wish List</h3>
+      <select class="sort-dropdown">
+        <option>Featured</option>
+        <option>Price: Low to High</option>
+        <option>Price: High to Low</option>
+        <option>Recently Added</option>
+      </select>
+    </div>
+    
+    <div class="registry-content">
+      <div class="registry-filters">
+        <h4>Price</h4>
+        <div class="filter-group">
+          <label><input type="checkbox"> $0-49</label>
+          <label><input type="checkbox"> $50-99</label>
+          <label><input type="checkbox"> $100-149</label>
+          <label><input type="checkbox"> $150+</label>
+        </div>
+        
+        <h4>Status</h4>
+        <div class="filter-group">
+          <label><input type="checkbox"> Available</label>
+          <label><input type="checkbox"> Purchased</label>
+        </div>
+      </div>
+      
+      <div class="registry-items">
+        <div class="registry-item">
+          <img src="https://picsum.photos/400/300?random=20" alt="Honeymoon Fund">
+          <div class="registry-item-content">
+            <h4>Cash Fund</h4>
+            <p><strong>Honeymoon Fund</strong></p>
+            <p>Help us create magical memories on our dream honeymoon to Santorini! ✈️</p>
+            <div class="amount">Gift any amount</div>
+          </div>
+        </div>
+        
+        <div class="registry-item">
+          <img src="https://picsum.photos/400/300?random=21" alt="Dinner for Two">
+          <div class="registry-item-content">
+            <h4>Cash Fund</h4>
+            <p><strong>Dinner for Two</strong></p>
+            <p>Romantic dinners at our favorite restaurants around the city 🍽️</p>
+            <div class="amount">$75 - $150</div>
+          </div>
+        </div>
+        
+        <div class="registry-item">
+          <img src="https://picsum.photos/400/300?random=22" alt="Home Decor">
+          <div class="registry-item-content">
+            <h4>Cash Fund</h4>
+            <p><strong>Home Sweet Home</strong></p>
+            <p>Decorating our first home together with love and style 🏠</p>
+            <div class="amount">$100 - $300</div>
+          </div>
+        </div>
+        
+        <div class="registry-item">
+          <img src="https://picsum.photos/400/300?random=23" alt="Weekend Getaway">
+          <div class="registry-item-content">
+            <h4>Cash Fund</h4>
+            <p><strong>Weekend Getaway</strong></p>
+            <p>Cozy weekend trips to explore new places together 🗺️</p>
+            <div class="amount">$200 - $500</div>
+          </div>
+        </div>
+        
+        <div class="registry-item">
+          <img src="https://picsum.photos/400/300?random=24" alt="Date Night Fund">
+          <div class="registry-item-content">
+            <h4>Cash Fund</h4>
+            <p><strong>Date Night Fund</strong></p>
+            <p>Keep the romance alive with regular date nights 💕</p>
+            <div class="amount">$50 - $100</div>
+          </div>
+        </div>
+        
+        <div class="registry-item">
+          <img src="https://picsum.photos/400/300?random=25" alt="Adventure Fund">
+          <div class="registry-item-content">
+            <h4>Cash Fund</h4>
+            <p><strong>Adventure Fund</strong></p>
+            <p>Exploring new places and creating unforgettable memories 🌍</p>
+            <div class="amount">$150 - $400</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="reveal" style="text-align:center;margin:30px 0">
+  <h2 style="color:var(--accent);margin:0 0 15px">Need Help? Contact Us</h2>
+  <p style="color:var(--muted);margin:0 0 25px;font-style:italic">We're here to help make your experience perfect! 💕</p>
+  
+  <div class="grid cols-3" style="gap:20px;max-width:900px;margin:0 auto">
+    <div class="section-card" style="background:linear-gradient(135deg, rgba(255,79,129,.05), rgba(255,209,102,.08));border:1px solid var(--line);border-radius:16px;padding:20px;transition:all .3s ease">
+      <div style="font-size:32px;margin:0 0 10px">📧</div>
+      <h3 style="color:var(--accent);margin:0 0 8px;font-size:18px">Email Us</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:14px">Send us an email anytime</p>
+      <a href="mailto:priyaandarjun2025@gmail.com" style="color:var(--accent);text-decoration:none;font-weight:600;font-size:16px">priyaandarjun2025@gmail.com</a>
+    </div>
+    
+    <div class="section-card" style="background:linear-gradient(135deg, rgba(255,79,129,.05), rgba(255,209,102,.08));border:1px solid var(--line);border-radius:16px;padding:20px;transition:all .3s ease">
+      <div style="font-size:32px;margin:0 0 10px">💬</div>
+      <h3 style="color:var(--accent);margin:0 0 8px;font-size:18px">WhatsApp</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:14px">Quick response via WhatsApp</p>
+      <a href="https://wa.me/17815833326" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;font-weight:600;font-size:16px">+1 (781) 583-3326</a>
+    </div>
+    
+    <div class="section-card" style="background:linear-gradient(135deg, rgba(255,79,129,.05), rgba(255,209,102,.08));border:1px solid var(--line);border-radius:16px;padding:20px;transition:all .3s ease">
+      <div style="font-size:32px;margin:0 0 10px">🤖</div>
+      <h3 style="color:var(--accent);margin:0 0 8px;font-size:18px">Live Chat</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:14px">Chat with our AI assistant</p>
+    </div>
+  </div>
+  
+  <p style="color:var(--muted);margin:20px 0 0;font-size:14px">We usually respond within minutes</p>
+</section></main>
+
+<!-- Floating Hearts Animation -->
+<div class="floating-hearts">
+  <div class="heart">💕</div>
+  <div class="heart">💖</div>
+  <div class="heart">💗</div>
+  <div class="heart">💝</div>
+  <div class="heart">💕</div>
+  <div class="heart">💖</div>
+  <div class="heart">💗</div>
+  <div class="heart">💝</div>
+</div>
+
+<!-- Chat Assistant (n8n ESM embed) -->
+<script type="module">
+  import { createChat } from "https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js";
+
+  createChat({
+    webhookUrl: "https://eallianceai.app.n8n.cloud/webhook/3bb30134-a4bb-4a04-b319-6061e2922c46/chat",
+    initialMessages: [
+      "Hi there! 👋",
+      "My name is Virat. How can I assist you today?",
+    ],
+    i18n: {
+      en: {
+        title: "Hi there! 👋",
+        subtitle: "Start a chat. We're here to help you 24/7.",
+        inputPlaceholder: "Type your question.",
+      },
+    },
+  });
+</script>
+
+<script src="assets/common.js" defer></script>
+
+<script>
+// Registry filters functionality
+document.addEventListener('DOMContentLoaded', function() {
+  const filterCheckboxes = document.querySelectorAll('.filter-group input[type="checkbox"]');
+  const registryItems = document.querySelectorAll('.registry-item');
+  const sortDropdown = document.querySelector('.sort-dropdown');
+  
+  // Filter functionality
+  function applyFilters() {
+    const selectedPriceFilters = Array.from(document.querySelectorAll('.filter-group input[type="checkbox"]:checked'))
+      .map(cb => cb.parentElement.textContent.trim());
+    
+    registryItems.forEach(item => {
+      const amountText = item.querySelector('.amount').textContent;
+      let shouldShow = true;
+      
+      // Check price filters
+      if (selectedPriceFilters.length > 0) {
+        shouldShow = false;
+        selectedPriceFilters.forEach(filter => {
+          if (filter.includes('$0-49') && (amountText.includes('any amount') || amountText.includes('$50'))) {
+            shouldShow = true;
+          } else if (filter.includes('$50-99') && (amountText.includes('$75') || amountText.includes('$50'))) {
+            shouldShow = true;
+          } else if (filter.includes('$100-149') && (amountText.includes('$100') || amountText.includes('$150'))) {
+            shouldShow = true;
+          } else if (filter.includes('$150+') && (amountText.includes('$200') || amountText.includes('$300') || amountText.includes('$400') || amountText.includes('$500'))) {
+            shouldShow = true;
+          }
+        });
+      }
+      
+      item.style.display = shouldShow ? 'block' : 'none';
+    });
+  }
+  
+  // Sort functionality
+  function applySort() {
+    const sortValue = sortDropdown.value;
+    const itemsArray = Array.from(registryItems);
+    
+    itemsArray.sort((a, b) => {
+      const amountA = a.querySelector('.amount').textContent;
+      const amountB = b.querySelector('.amount').textContent;
+      
+      switch(sortValue) {
+        case 'Price: Low to High':
+          return getPriceValue(amountA) - getPriceValue(amountB);
+        case 'Price: High to Low':
+          return getPriceValue(amountB) - getPriceValue(amountA);
+        case 'Recently Added':
+          // For demo purposes, keep original order
+          return 0;
+        default: // Featured
+          return 0;
+      }
+    });
+    
+    const container = document.querySelector('.registry-items');
+    itemsArray.forEach(item => container.appendChild(item));
+  }
+  
+  function getPriceValue(amountText) {
+    if (amountText.includes('any amount')) return 0;
+    if (amountText.includes('$50')) return 50;
+    if (amountText.includes('$75')) return 75;
+    if (amountText.includes('$100')) return 100;
+    if (amountText.includes('$150')) return 150;
+    if (amountText.includes('$200')) return 200;
+    if (amountText.includes('$300')) return 300;
+    if (amountText.includes('$400')) return 400;
+    if (amountText.includes('$500')) return 500;
+    return 0;
+  }
+  
+  // Add event listeners
+  filterCheckboxes.forEach(checkbox => {
+    checkbox.addEventListener('change', applyFilters);
+  });
+  
+  sortDropdown.addEventListener('change', applySort);
+});
+</script>
+</body></html>

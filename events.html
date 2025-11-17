@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Priya & Arjun — Events</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="assets/styles.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
+  <style>
+    .event-card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,.08);transition:all .4s ease;position:relative;margin:20px 0}
+    .event-card:hover{transform:translateY(-12px);box-shadow:0 25px 50px rgba(0,0,0,.15)}
+    .event-image{height:250px;background-size:cover;background-position:center;position:relative;overflow:hidden;transition:transform .5s ease}
+    .event-card:hover .event-image{transform:scale(1.08)}
+    .event-overlay{position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(135deg, rgba(255,79,129,.2), rgba(255,209,102,.3));transition:opacity .3s ease}
+    @keyframes floatUp{0%{transform:translateY(100%) rotate(0deg);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-20%) rotate(360deg);opacity:0}}@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+    .event-card:hover .event-overlay{opacity:.8}
+    .day-badge{position:absolute;top:20px;right:20px;background:rgba(255,255,255,.95);padding:8px 16px;border-radius:25px;font-size:13px;font-weight:700;color:var(--accent);backdrop-filter:blur(10px);box-shadow:0 4px 15px rgba(0,0,0,.1)}
+    .event-content{padding:25px;position:relative}
+    .event-time{background:linear-gradient(135deg, var(--accent), var(--accent-2));color:#fff;padding:8px 16px;border-radius:20px;font-size:14px;font-weight:700;display:inline-block;margin:10px 0}
+    .event-location{color:var(--muted);font-size:14px;margin:5px 0}
+    .event-description{color:var(--muted);line-height:1.6;margin:15px 0 0}
+    .event-icon{position:absolute;top:20px;left:20px;width:50px;height:50px;background:rgba(255,255,255,.9);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;backdrop-filter:blur(10px)}
+    .timeline-connector{position:relative;margin:40px 0}
+    .timeline-connector::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:3px;background:linear-gradient(180deg, var(--accent), var(--accent-2));transform:translateX(-50%);border-radius:2px}
+    .timeline-dot{position:absolute;left:50%;top:50%;width:20px;height:20px;background:var(--accent-2);border:4px solid #fff;border-radius:50%;transform:translate(-50%, -50%);box-shadow:0 4px 15px rgba(0,0,0,.2)}
+    @media(max-width:900px){.grid.cols-2{grid-template-columns:1fr}.timeline-connector::before{left:20px;transform:none}.timeline-dot{left:20px;transform:translateY(-50%)}}
+  </style>
+</head>
+<body>
+<header>
+  <h1 class="names" style="font-family:'Playfair Display',serif;font-size:48px;color:#d4a574;margin:20px 0 15px;font-weight:600;letter-spacing:1px;text-shadow:0 2px 4px rgba(0,0,0,0.1)">Priya & Arjun</h1>
+  <div class="meta" style="color:#7a6b8a;letter-spacing:.2em;text-transform:uppercase;font-size:14px;margin:0 0 25px;font-weight:500">Sunday, September 21, 2025 • Chicago, IL</div>
+  <nav class="main" style="display:flex;gap:25px;justify-content:center;flex-wrap:wrap;margin:0">
+    <a href="index.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Home</a>
+    <a href="story.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Our Story</a>
+    <a href="photos.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Photos</a>
+    <a href="faq.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Q + A</a>
+    <a href="events.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Events</a>
+    <a href="registry.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Registry</a>
+    <a href="rsvp.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">RSVP</a>
+  </nav>
+</header>
+<main>
+<section id="events" class="reveal">
+  <h2 style="text-align:center;margin:0 0 18px">Wedding Weekend Events</h2>
+  <p style="text-align:center;color:var(--muted);margin:0 0 30px;font-style:italic">Join us for a weekend of celebration and joy! 🎉</p>
+  
+  <!-- Friday Events -->
+  <div style="margin:30px 0">
+    <h3 style="color:var(--accent);text-align:center;margin:0 0 20px;font-size:28px">Friday, September 20, 2025</h3>
+    
+    <div class="grid cols-2" style="gap:20px;margin:20px 0">
+      <div class="event-card">
+        <div class="event-image" style="background:linear-gradient(135deg, rgba(255,79,129,.1), rgba(255,209,102,.15)), url('https://picsum.photos/800/600?random=40');background-size:cover;background-position:center">
+          <div class="event-overlay"></div>
+          <div class="event-icon">🍽️</div>
+          <div class="day-badge">FRIDAY</div>
+        </div>
+        <div class="event-content">
+          <h4 style="color:var(--accent);margin:0 0 8px;font-size:22px">Welcome Dinner</h4>
+          <div class="event-time">7:00 PM - 10:00 PM</div>
+          <p class="event-location"><strong>📍 The Empress</strong><br>200 E Lake St, Addison, IL 60101</p>
+          <p style="margin:8px 0"><strong>Dress Code:</strong> Smart Casual</p>
+          <p class="event-description">Join us for a relaxed welcome dinner to kick off our celebration weekend! This is a great opportunity to meet other guests and enjoy delicious food in a casual setting. We'll have a mix of Indian and American cuisine to please everyone's palate.</p>
+          <a class="btn" href="https://maps.google.com" target="_blank" rel="noopener" style="margin-top:15px;display:inline-block">Get Directions →</a>
+        </div>
+      </div>
+      
+      <div class="event-card">
+        <div class="event-image" style="background:linear-gradient(135deg, rgba(255,79,129,.1), rgba(255,209,102,.15)), url('https://picsum.photos/800/600?random=41');background-size:cover;background-position:center">
+          <div class="event-overlay"></div>
+          <div class="event-icon">💃</div>
+          <div class="day-badge">FRIDAY</div>
+        </div>
+        <div class="event-content">
+          <h4 style="color:var(--accent);margin:0 0 8px;font-size:22px">Sangeet Night</h4>
+          <div class="event-time">8:00 PM - 12:00 AM</div>
+          <p class="event-location"><strong>📍 The Empress</strong><br>200 E Lake St, Addison, IL 60101</p>
+          <p style="margin:8px 0"><strong>Dress Code:</strong> Traditional Indian Attire Encouraged</p>
+          <p class="event-description">Dance the night away with Bollywood beats and celebration! This is our pre-wedding party where we'll have performances, dancing, and lots of fun. Traditional Indian attire is encouraged but not required - wear what makes you feel festive!</p>
+          <a class="btn" href="https://maps.google.com" target="_blank" rel="noopener" style="margin-top:15px;display:inline-block">Get Directions →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="timeline-connector">
+    <div class="timeline-dot"></div>
+  </div>
+  
+  <!-- Saturday Events -->
+  <div style="margin:30px 0">
+    <h3 style="color:var(--accent);text-align:center;margin:0 0 20px;font-size:28px">Saturday, September 21, 2025</h3>
+    
+    <div class="grid cols-2" style="gap:20px;margin:20px 0">
+      <div class="event-card">
+        <div class="event-image" style="background:linear-gradient(135deg, rgba(255,79,129,.1), rgba(255,209,102,.15)), url('https://picsum.photos/800/600?random=42');background-size:cover;background-position:center">
+          <div class="event-overlay"></div>
+          <div class="event-icon">💍</div>
+          <div class="day-badge">SATURDAY</div>
+        </div>
+        <div class="event-content">
+          <h4 style="color:var(--accent);margin:0 0 8px;font-size:22px">Wedding Ceremony</h4>
+          <div class="event-time">10:30 AM - 12:00 PM</div>
+          <p class="event-location"><strong>📍 The Lakeside Pavilion</strong><br>2815 Jorie Blvd, Chicago, IL 60523</p>
+          <p style="margin:8px 0"><strong>Dress Code:</strong> Festive Semi-Formal</p>
+          <p class="event-description">Our main ceremony surrounded by family and friends. Please arrive 15-20 minutes early to find your seat and settle in before the magic begins! The ceremony will be held outdoors with beautiful lake views as our backdrop.</p>
+          <a class="btn" href="https://maps.google.com" target="_blank" rel="noopener" style="margin-top:15px;display:inline-block">Get Directions →</a>
+        </div>
+      </div>
+      
+      <div class="event-card">
+        <div class="event-image" style="background:linear-gradient(135deg, rgba(255,79,129,.1), rgba(255,209,102,.15)), url('https://picsum.photos/800/600?random=43');background-size:cover;background-position:center">
+          <div class="event-overlay"></div>
+          <div class="event-icon">🎉</div>
+          <div class="day-badge">SATURDAY</div>
+        </div>
+        <div class="event-content">
+          <h4 style="color:var(--accent);margin:0 0 8px;font-size:22px">Reception</h4>
+          <div class="event-time">12:30 PM - 4:00 PM</div>
+          <p class="event-location"><strong>📍 The Lakeside Pavilion</strong><br>2815 Jorie Blvd, Chicago, IL 60523</p>
+          <p style="margin:8px 0"><strong>Dress Code:</strong> Festive Semi-Formal</p>
+          <p class="event-description">Lunch reception with live music, dancing, and celebration. We'll have a mix of traditional Indian and contemporary music, delicious food, and plenty of dancing. This is where the real party begins!</p>
+          <a class="btn" href="https://maps.google.com" target="_blank" rel="noopener" style="margin-top:15px;display:inline-block">Get Directions →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Additional Information -->
+  <div class="section-card" style="margin:30px 0;text-align:center">
+    <h3 style="color:var(--accent);margin:0 0 15px">Important Information</h3>
+    <div class="grid cols-3" style="gap:20px;text-align:left">
+      <div>
+        <h4 style="color:var(--accent);margin:0 0 8px">Transportation</h4>
+        <p style="margin:0;color:var(--muted)">Shuttle service will be provided between recommended hotels and all venues. Schedule will be shared closer to the date.</p>
+      </div>
+      <div>
+        <h4 style="color:var(--accent);margin:0 0 8px">Parking</h4>
+        <p style="margin:0;color:var(--muted)">Complimentary parking is available at all venues. Valet service will be provided at The Lakeside Pavilion.</p>
+      </div>
+      <div>
+        <h4 style="color:var(--accent);margin:0 0 8px">Weather</h4>
+        <p style="margin:0;color:var(--muted)">All events are planned for outdoor/indoor venues. We'll have backup plans for any weather concerns.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="reveal" style="text-align:center;margin:30px 0">
+  <h2 style="color:var(--accent);margin:0 0 15px">Need Help? Contact Us</h2>
+  <p style="color:var(--muted);margin:0 0 25px;font-style:italic">We're here to help make your experience perfect! 💕</p>
+  
+  <div class="grid cols-3" style="gap:20px;max-width:900px;margin:0 auto">
+    <div class="section-card" style="background:linear-gradient(135deg, rgba(255,79,129,.05), rgba(255,209,102,.08));border:1px solid var(--line);border-radius:16px;padding:20px;transition:all .3s ease">
+      <div style="font-size:32px;margin:0 0 10px">📧</div>
+      <h3 style="color:var(--accent);margin:0 0 8px;font-size:18px">Email Us</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:14px">Send us an email anytime</p>
+      <a href="mailto:priyaandarjun2025@gmail.com" style="color:var(--accent);text-decoration:none;font-weight:600;font-size:16px">priyaandarjun2025@gmail.com</a>
+    </div>
+    
+    <div class="section-card" style="background:linear-gradient(135deg, rgba(255,79,129,.05), rgba(255,209,102,.08));border:1px solid var(--line);border-radius:16px;padding:20px;transition:all .3s ease">
+      <div style="font-size:32px;margin:0 0 10px">💬</div>
+      <h3 style="color:var(--accent);margin:0 0 8px;font-size:18px">WhatsApp</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:14px">Quick response via WhatsApp</p>
+      <a href="https://wa.me/17815833326" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;font-weight:600;font-size:16px">+1 (781) 583-3326</a>
+    </div>
+    
+    <div class="section-card" style="background:linear-gradient(135deg, rgba(255,79,129,.05), rgba(255,209,102,.08));border:1px solid var(--line);border-radius:16px;padding:20px;transition:all .3s ease">
+      <div style="font-size:32px;margin:0 0 10px">🤖</div>
+      <h3 style="color:var(--accent);margin:0 0 8px;font-size:18px">Live Chat</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:14px">Chat with our AI assistant</p>
+    </div>
+  </div>
+  
+  <p style="color:var(--muted);margin:20px 0 0;font-size:14px">We usually respond within minutes</p>
+</section>
+</main>
+
+<!-- Floating Hearts Animation -->
+<div class="floating-hearts">
+  <div class="heart">💕</div>
+  <div class="heart">💖</div>
+  <div class="heart">💗</div>
+  <div class="heart">💝</div>
+  <div class="heart">💕</div>
+  <div class="heart">💖</div>
+  <div class="heart">💗</div>
+  <div class="heart">💝</div>
+</div>
+
+<!-- Chat Assistant (n8n ESM embed) -->
+<script type="module">
+  import { createChat } from "https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js";
+
+  createChat({
+    webhookUrl: "https://eallianceai.app.n8n.cloud/webhook/3bb30134-a4bb-4a04-b319-6061e2922c46/chat",
+    initialMessages: [
+      "Hi there! 👋",
+      "My name is Virat. How can I assist you today?",
+    ],
+    i18n: {
+      en: {
+        title: "Hi there! 👋",
+        subtitle: "Start a chat. We're here to help you 24/7.",
+        inputPlaceholder: "Type your question.",
+      },
+    },
+  });
+</script>
+
+<script src="assets/common.js" defer></script>
+</body></html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Priya & Arjun — Our Story</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
+<style>
+:root{--bg:#f8f4ff;--ink:#2d1b3d;--muted:#7a6b8a;--accent:#c8a2c8;--accent-2:#e6d7ff;--card:#ffffff;--line:#e0d0f0;--gradient-1:linear-gradient(135deg, rgba(200,162,200,.15), rgba(230,215,255,.2));--gradient-2:linear-gradient(45deg, rgba(200,162,200,.12), rgba(230,215,255,.18));--gradient-3:linear-gradient(225deg, rgba(200,162,200,.08), rgba(230,215,255,.12));}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;transition:all .3s ease;position:relative}body::before{content:'';position:fixed;top:0;left:0;width:100%;height:100%;background:radial-gradient(circle at 20% 80%, rgba(200,162,200,.08) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(230,215,255,.1) 0%, transparent 50%), radial-gradient(circle at 40% 40%, rgba(200,162,200,.05) 0%, transparent 50%);pointer-events:none;z-index:-1}
+img{max-width:100%;display:block}a{color:var(--accent);text-decoration:none}a:hover{opacity:.85}
+header{padding:20px;text-align:center;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.names{font-family:'Playfair Display',serif;font-size:42px;color:var(--accent);margin:0}
+.meta{color:var(--muted);letter-spacing:.15em;text-transform:uppercase;font-size:12px;margin-top:4px}
+nav.main{margin-top:10px;display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+nav.main a{color:var(--ink);text-decoration:none;font-weight:600;padding:6px 8px;border-radius:10px}
+nav.main a:hover{background:rgba(255,79,129,.12)}
+main{padding:30px;max-width:1100px;margin:0 auto}
+h1,h2{font-family:'Playfair Display',serif;color:var(--accent)}p{color:var(--muted)}
+.timeline{position:relative;margin:20px auto;max-width:1200px}
+.timeline::before{content:"";position:absolute;left:50%;top:60px;bottom:0;width:2px;background:var(--line);transform:translateX(-50%)}
+.titem{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;margin:60px 0;position:relative;min-height:400px}
+.titem .dot{position:absolute;left:50%;width:16px;height:16px;background:var(--accent-2);border:4px solid #fff;border-radius:50%;transform:translate(-50%, -50%);z-index:2}
+.titem .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 18px rgba(0,0,0,.04);color:var(--ink)}
+.titem h4{margin:0 0 8px;font-size:16px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.titem h3{margin:0 0 12px;font-size:28px;color:var(--accent);font-weight:600;line-height:1.2}
+.titem p{margin:0;color:var(--muted);font-size:16px;line-height:1.6}
+.titem figure{margin:0;border-radius:12px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,0.15);border:1px solid var(--line)}
+.titem figure img{width:100%;height:400px;object-fit:cover}
+@media (max-width:900px){.timeline::before{left:8px;transform:none}.titem{grid-template-columns:1fr;gap:20px;min-height:auto}.titem .dot{left:8px}.titem .left,.titem .right{order:unset}.titem .card{padding-left:28px}}
+.section-card{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:16px;padding:18px;box-shadow:0 8px 18px rgba(0,0,0,.1)}
+.grid{display:grid;gap:16px}.grid.cols-2{grid-template-columns:repeat(2,1fr)}.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.grid.cols-2,.grid.cols-3{grid-template-columns:1fr}}
+.reveal{opacity:0;transform:translateY(30px);transition:all .8s ease}.reveal.show{opacity:1;transform:translateY(0)}
+.floating-hearts{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:1}.heart{position:absolute;color:rgba(255,79,129,.3);font-size:20px;animation:float 6s infinite linear}.heart:nth-child(odd){animation-delay:-2s}.heart:nth-child(even){animation-delay:-4s}@keyframes float{0%{transform:translateY(100vh) rotate(0deg);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-100px) rotate(360deg);opacity:0}}@keyframes floatUp{0%{transform:translateY(100%) rotate(0deg);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-20%) rotate(360deg);opacity:0}}@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+</style>
+</head><body>
+<header>
+  <h1 class="names" style="font-family:'Playfair Display',serif;font-size:48px;color:#d4a574;margin:20px 0 15px;font-weight:600;letter-spacing:1px;text-shadow:0 2px 4px rgba(0,0,0,0.1)">Priya & Arjun</h1>
+  <div class="meta" style="color:#7a6b8a;letter-spacing:.2em;text-transform:uppercase;font-size:14px;margin:0 0 25px;font-weight:500">Sunday, September 21, 2025 • Chicago, IL</div>
+  <nav class="main" style="display:flex;gap:25px;justify-content:center;flex-wrap:wrap;margin:0">
+    <a href="index.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Home</a>
+    <a href="story.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Our Story</a>
+    <a href="photos.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Photos</a>
+    <a href="faq.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Q + A</a>
+    <a href="travel.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Travel</a>
+    <a href="registry.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Registry</a>
+    <a href="rsvp.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">RSVP</a>
+  </nav>
+</header>
+<main>
+<section id="story" class="timeline reveal">
+  <h2 style="text-align:center;margin:0 0 18px">Our Love Story</h2>
+  <p style="text-align:center;color:var(--muted);margin:0 0 30px;font-style:italic">Every great love story has a beginning... ✨</p>
+  
+  <div class="titem" style="display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;margin:60px 0;position:relative;min-height:400px">
+    <span class="dot" style="position:absolute;left:50%;width:16px;height:16px;background:var(--accent-2);border:4px solid #fff;border-radius:50%;transform:translate(-50%, -50%);z-index:2;top:50%"></span>
+    <figure class="left" style="order:1;margin:0;border-radius:12px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,0.15);border:1px solid var(--line)"><img src="coffee.png" alt="First coffee - Couple having coffee together" style="width:100%;height:400px;object-fit:cover"/></figure>
+    <div class="card right" style="order:2;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 18px rgba(0,0,0,.04);color:var(--ink)">
+      <h4 style="margin:0 0 8px;font-size:16px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600">October 2023</h4>
+      <h3 style="margin:0 0 12px;font-size:28px;color:var(--accent);font-weight:600;line-height:1.2">First coffee, endless conversation</h3>
+      <p style="margin:0;color:var(--muted);font-size:16px;line-height:1.6">We met at a neighborhood café and stayed until closing time. What started as a simple coffee date turned into hours of laughter, shared dreams, and the realization that we'd found something special. The barista had to kick us out! ☕</p>
+    </div>
+  </div>
+  
+  <div class="titem" style="display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;margin:60px 0;position:relative;min-height:400px">
+    <span class="dot" style="position:absolute;left:50%;width:16px;height:16px;background:var(--accent-2);border:4px solid #fff;border-radius:50%;transform:translate(-50%, -50%);z-index:2;top:50%"></span>
+    <div class="card left" style="order:1;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 18px rgba(0,0,0,.04);color:var(--ink)">
+      <h4 style="margin:0 0 8px;font-size:16px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600">January 2024</h4>
+      <h3 style="margin:0 0 12px;font-size:28px;color:var(--accent);font-weight:600;line-height:1.2">Weekend adventures become our thing</h3>
+      <p style="margin:0;color:var(--muted);font-size:16px;line-height:1.6">Muddy shoes, happy hearts, and a shared playlist for the road. We discovered our love for exploring together - from mountain trails to city streets, every adventure brought us closer. Our favorite song? "Perfect" by Ed Sheeran, of course! 🎵</p>
+    </div>
+           <figure class="right" style="order:2;margin:0;border-radius:12px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,0.15);border:1px solid var(--line)"><img src="adventure.png?v=2" alt="Weekend adventures" style="width:100%;height:400px;object-fit:cover;display:block"/></figure>
+  </div>
+  
+  <div class="titem" style="display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;margin:60px 0;position:relative;min-height:400px">
+    <span class="dot" style="position:absolute;left:50%;width:16px;height:16px;background:var(--accent-2);border:4px solid #fff;border-radius:50%;transform:translate(-50%, -50%);z-index:2;top:50%"></span>
+    <figure class="left" style="order:1;margin:0;border-radius:12px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,0.15);border:1px solid var(--line)"><img src="proposal.png" alt="Proposal" style="width:100%;height:400px;object-fit:cover"/></figure>
+    <div class="card right" style="order:2;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 18px rgba(0,0,0,.04);color:var(--ink)">
+      <h4 style="margin:0 0 8px;font-size:16px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600">May 2025</h4>
+      <h3 style="margin:0 0 12px;font-size:28px;color:var(--accent);font-weight:600;line-height:1.2">He asked, she said yes</h3>
+      <p style="margin:0;color:var(--muted);font-size:16px;line-height:1.6">At sunset by the lake, with a very nervous speech and the sparkliest ring. The moment was perfect - golden hour lighting, gentle waves, and tears of joy. "Will you marry me?" "Yes, a thousand times yes!" 💍</p>
+    </div>
+  </div>
+  
+  <div class="titem" style="display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;margin:60px 0;position:relative;min-height:400px">
+    <span class="dot" style="position:absolute;left:50%;width:16px;height:16px;background:var(--accent-2);border:4px solid #fff;border-radius:50%;transform:translate(-50%, -50%);z-index:2;top:50%"></span>
+    <div class="card left" style="order:1;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 18px rgba(0,0,0,.04);color:var(--ink)">
+      <h4 style="margin:0 0 8px;font-size:16px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600">September 2025</h4>
+      <h3 style="margin:0 0 12px;font-size:28px;color:var(--accent);font-weight:600;line-height:1.2">Our happily ever after begins</h3>
+      <p style="margin:0;color:var(--muted);font-size:16px;line-height:1.6">Surrounded by our favorite people, we'll say "I do" and start our greatest adventure yet. Here's to forever and always! 💕</p>
+    </div>
+           <figure class="right" style="order:2;margin:0;border-radius:12px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,0.15);border:1px solid var(--line)"><img src="happy.png?v=2" alt="Our happily ever after begins" style="width:100%;height:400px;object-fit:cover;display:block"/></figure>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="reveal" style="text-align:center;margin:30px 0">
+  <h2 style="color:var(--accent);margin:0 0 15px">Need Help? Contact Us</h2>
+  <p style="color:var(--muted);margin:0 0 25px;font-style:italic">We're here to help make your experience perfect! 💕</p>
+  
+  <div class="grid cols-3" style="gap:20px;max-width:900px;margin:0 auto">
+    <div class="section-card" style="background:linear-gradient(135deg, rgba(255,79,129,.05), rgba(255,209,102,.08));border:1px solid var(--line);border-radius:16px;padding:20px;transition:all .3s ease">
+      <div style="font-size:32px;margin:0 0 10px">📧</div>
+      <h3 style="color:var(--accent);margin:0 0 8px;font-size:18px">Email Us</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:14px">Send us an email anytime</p>
+      <a href="mailto:priyaandarjun2025@gmail.com" style="color:var(--accent);text-decoration:none;font-weight:600;font-size:16px">priyaandarjun2025@gmail.com</a>
+    </div>
+    
+    <div class="section-card" style="background:linear-gradient(135deg, rgba(255,79,129,.05), rgba(255,209,102,.08));border:1px solid var(--line);border-radius:16px;padding:20px;transition:all .3s ease">
+      <div style="font-size:32px;margin:0 0 10px">💬</div>
+      <h3 style="color:var(--accent);margin:0 0 8px;font-size:18px">WhatsApp</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:14px">Quick response via WhatsApp</p>
+      <a href="https://wa.me/17815833326" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;font-weight:600;font-size:16px">+1 (781) 583-3326</a>
+    </div>
+    
+    <div class="section-card" style="background:linear-gradient(135deg, rgba(255,79,129,.05), rgba(255,209,102,.08));border:1px solid var(--line);border-radius:16px;padding:20px;transition:all .3s ease">
+      <div style="font-size:32px;margin:0 0 10px">🤖</div>
+      <h3 style="color:var(--accent);margin:0 0 8px;font-size:18px">Live Chat</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:14px">Chat with our AI assistant</p>
+    </div>
+  </div>
+  
+  <p style="color:var(--muted);margin:20px 0 0;font-size:14px">We usually respond within minutes</p>
+</section></main>
+
+<!-- Floating Hearts Animation -->
+<div class="floating-hearts">
+  <div class="heart">💕</div>
+  <div class="heart">💖</div>
+  <div class="heart">💗</div>
+  <div class="heart">💝</div>
+  <div class="heart">💕</div>
+  <div class="heart">💖</div>
+  <div class="heart">💗</div>
+  <div class="heart">💝</div>
+</div>
+
+
+<script>
+// Reveal animations
+const io=new IntersectionObserver((es)=>{es.forEach(el=>{if(el.isIntersecting){el.target.classList.add('show');io.unobserve(el.target);}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+
+<!-- Chat Assistant (n8n ESM embed) -->
+<script type="module">
+  import { createChat } from "https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js";
+
+  createChat({
+    webhookUrl: "https://eallianceai.app.n8n.cloud/webhook/3bb30134-a4bb-4a04-b319-6061e2922c46/chat",
+    initialMessages: [
+      "Hi there! 👋",
+      "My name is Virat. How can I assist you today?",
+    ],
+    i18n: {
+      en: {
+        title: "Hi there! 👋",
+        subtitle: "Start a chat. We're here to help you 24/7.",
+        inputPlaceholder: "Type your question.",
+      },
+    },
+  });
+</script>
+</body></html>

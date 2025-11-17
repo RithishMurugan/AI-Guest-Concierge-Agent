@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Priya & Arjun — Photos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="assets/styles.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
+<style>
+.floating-hearts{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:1}.heart{position:absolute;color:rgba(255,79,129,.3);font-size:20px;animation:float 6s infinite linear}.heart:nth-child(odd){animation-delay:-2s}.heart:nth-child(even){animation-delay:-4s}@keyframes float{0%{transform:translateY(100vh) rotate(0deg);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-100px) rotate(360deg);opacity:0}}@keyframes floatUp{0%{transform:translateY(100%) rotate(0deg);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-20%) rotate(360deg);opacity:0}}@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+</style>
+</head>
+<body>
+<header>
+  <h1 class="names" style="font-family:'Playfair Display',serif;font-size:48px;color:#d4a574;margin:20px 0 15px;font-weight:600;letter-spacing:1px;text-shadow:0 2px 4px rgba(0,0,0,0.1)">Priya & Arjun</h1>
+  <div class="meta" style="color:#7a6b8a;letter-spacing:.2em;text-transform:uppercase;font-size:14px;margin:0 0 25px;font-weight:500">Sunday, September 21, 2025 • Chicago, IL</div>
+  <nav class="main" style="display:flex;gap:25px;justify-content:center;flex-wrap:wrap;margin:0">
+    <a href="index.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Home</a>
+    <a href="story.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Our Story</a>
+    <a href="photos.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Photos</a>
+    <a href="faq.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Q + A</a>
+    <a href="travel.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Travel</a>
+    <a href="registry.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">Registry</a>
+    <a href="rsvp.html" style="color:#2d1b3d;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:20px;transition:all 0.3s ease;font-size:15px" onmouseover="this.style.background='linear-gradient(135deg, #d4a574, #c8a2c8)';this.style.color='white';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='transparent';this.style.color='#2d1b3d';this.style.transform='translateY(0)'">RSVP</a>
+  </nav>
+</header>
+<main>
+<section id="photos" class="reveal">
+  <h2 style="text-align:center;margin:0 0 18px">Our Photo Gallery</h2>
+  <p style="text-align:center;color:var(--muted);margin:0 0 30px;font-style:italic">Capturing moments, creating memories 📸</p>
+  <div class="gallery" style="display:grid;grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));gap:20px;max-width:1200px;margin:0 auto;padding:0 20px">
+    
+    <!-- Photo 1 -->
+    <div class="photo-item" style="position:relative;overflow:hidden;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,0.1);transition:transform 0.3s ease, box-shadow 0.3s ease" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 16px 48px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 32px rgba(0,0,0,0.1)'">
+      <img src="photos/1.webp" alt="Wedding Photo 1" style="width:100%;height:400px;object-fit:cover;display:block">
+    </div>
+
+    <!-- Photo 2 -->
+    <div class="photo-item" style="position:relative;overflow:hidden;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,0.1);transition:transform 0.3s ease, box-shadow 0.3s ease" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 16px 48px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 32px rgba(0,0,0,0.1)'">
+      <img src="photos/2.webp" alt="Wedding Photo 2" style="width:100%;height:400px;object-fit:cover;display:block">
+    </div>
+
+    <!-- Photo 3 -->
+    <div class="photo-item" style="position:relative;overflow:hidden;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,0.1);transition:transform 0.3s ease, box-shadow 0.3s ease" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 16px 48px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 32px rgba(0,0,0,0.1)'">
+      <img src="photos/3.webp" alt="Wedding Photo 3" style="width:100%;height:400px;object-fit:cover;display:block">
+    </div>
+
+    <!-- Photo 4 -->
+    <div class="photo-item" style="position:relative;overflow:hidden;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,0.1);transition:transform 0.3s ease, box-shadow 0.3s ease" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 16px 48px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 32px rgba(0,0,0,0.1)'">
+      <img src="photos/4.webp" alt="Wedding Photo 4" style="width:100%;height:400px;object-fit:cover;display:block">
+    </div>
+
+    <!-- Photo 5 -->
+    <div class="photo-item" style="position:relative;overflow:hidden;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,0.1);transition:transform 0.3s ease, box-shadow 0.3s ease" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 16px 48px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 32px rgba(0,0,0,0.1)'">
+      <img src="photos/5.webp" alt="Wedding Photo 5" style="width:100%;height:400px;object-fit:cover;display:block">
+    </div>
+
+    <!-- Photo 6 -->
+    <div class="photo-item" style="position:relative;overflow:hidden;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,0.1);transition:transform 0.3s ease, box-shadow 0.3s ease" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 16px 48px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 32px rgba(0,0,0,0.1)'">
+      <img src="photos/6.webp" alt="Wedding Photo 6" style="width:100%;height:400px;object-fit:cover;display:block">
+    </div>
+
+    <!-- Photo 7 -->
+    <div class="photo-item" style="position:relative;overflow:hidden;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,0.1);transition:transform 0.3s ease, box-shadow 0.3s ease" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 16px 48px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 32px rgba(0,0,0,0.1)'">
+      <img src="photos/7.webp" alt="Wedding Photo 7" style="width:100%;height:400px;object-fit:cover;display:block">
+    </div>
+
+    <!-- Photo 8 -->
+    <div class="photo-item" style="position:relative;overflow:hidden;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,0.1);transition:transform 0.3s ease, box-shadow 0.3s ease" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 16px 48px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 32px rgba(0,0,0,0.1)'">
+      <img src="photos/8.webp" alt="Wedding Photo 8" style="width:100%;height:400px;object-fit:cover;display:block">
+    </div>
+
+    <!-- Photo 9 -->
+    <div class="photo-item" style="position:relative;overflow:hidden;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,0.1);transition:transform 0.3s ease, box-shadow 0.3s ease" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 16px 48px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 32px rgba(0,0,0,0.1)'">
+      <img src="photos/9.webp" alt="Wedding Photo 9" style="width:100%;height:400px;object-fit:cover;display:block">
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="reveal" style="text-align:center;margin:30px 0">
+  <h2 style="color:var(--accent);margin:0 0 15px">Need Help? Contact Us</h2>
+  <p style="color:var(--muted);margin:0 0 25px;font-style:italic">We're here to help make your experience perfect! 💕</p>
+  
+  <div class="grid cols-3" style="gap:20px;max-width:900px;margin:0 auto">
+    <div class="section-card" style="background:linear-gradient(135deg, rgba(255,79,129,.05), rgba(255,209,102,.08));border:1px solid var(--line);border-radius:16px;padding:20px;transition:all .3s ease">
+      <div style="font-size:32px;margin:0 0 10px">📧</div>
+      <h3 style="color:var(--accent);margin:0 0 8px;font-size:18px">Email Us</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:14px">Send us an email anytime</p>
+      <a href="mailto:priyaandarjun2025@gmail.com" style="color:var(--accent);text-decoration:none;font-weight:600;font-size:16px">priyaandarjun2025@gmail.com</a>
+    </div>
+    
+    <div class="section-card" style="background:linear-gradient(135deg, rgba(255,79,129,.05), rgba(255,209,102,.08));border:1px solid var(--line);border-radius:16px;padding:20px;transition:all .3s ease">
+      <div style="font-size:32px;margin:0 0 10px">💬</div>
+      <h3 style="color:var(--accent);margin:0 0 8px;font-size:18px">WhatsApp</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:14px">Quick response via WhatsApp</p>
+      <a href="https://wa.me/17815833326" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;font-weight:600;font-size:16px">+1 (781) 583-3326</a>
+    </div>
+    
+    <div class="section-card" style="background:linear-gradient(135deg, rgba(255,79,129,.05), rgba(255,209,102,.08));border:1px solid var(--line);border-radius:16px;padding:20px;transition:all .3s ease">
+      <div style="font-size:32px;margin:0 0 10px">🤖</div>
+      <h3 style="color:var(--accent);margin:0 0 8px;font-size:18px">Live Chat</h3>
+      <p style="margin:0 0 12px;color:var(--muted);font-size:14px">Chat with our AI assistant</p>
+    </div>
+</div>
+  
+  <p style="color:var(--muted);margin:20px 0 0;font-size:14px">We usually respond within minutes</p>
+</section>
+
+</main>
+
+<!-- Floating Hearts Animation -->
+<div class="floating-hearts">
+  <div class="heart">💕</div>
+  <div class="heart">💖</div>
+  <div class="heart">💗</div>
+  <div class="heart">💝</div>
+  <div class="heart">💕</div>
+  <div class="heart">💖</div>
+  <div class="heart">💗</div>
+  <div class="heart">💝</div>
+</div>
+
+
+<!-- Chat Assistant (n8n ESM embed) -->
+<script type="module">
+  import { createChat } from "https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js";
+
+  createChat({
+    webhookUrl: "https://eallianceai.app.n8n.cloud/webhook/3bb30134-a4bb-4a04-b319-6061e2922c46/chat",
+    initialMessages: [
+      "Hi there! 👋",
+      "My name is Virat. How can I assist you today?",
+    ],
+    i18n: {
+      en: {
+        title: "Hi there! 👋",
+        subtitle: "Start a chat. We're here to help you 24/7.",
+        inputPlaceholder: "Type your question.",
+      },
+    },
+  });
+</script>
+ 
+<script src="assets/common.js" defer></script>
+</body></html>
